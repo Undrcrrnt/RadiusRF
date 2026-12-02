@@ -10,18 +10,24 @@
 
 <p align="center">
   <strong>See what this phone can already hear.</strong><br/>
-  Wi-Fi, Bluetooth, cellular, GPS, and optional USB receivers — <b>39 tools in one app</b>. Nothing is sent to attack a network.
+  Wi-Fi, Bluetooth, cellular, GPS, and optional USB receivers — <b>38 tools in one app</b>. Nothing is sent to attack a network.
+</p>
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=app.radiusrf">
+    <img alt="Get it on Google Play" height="80" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png">
+  </a>
 </p>
 
 ---
 
 ## ⚡ At a Glance
 
-RadiusRF shows the radios, sensors, and ports this phone already has — Wi-Fi, Bluetooth, BLE, NFC, IR, UWB, USB, GPS, cellular, magnetometer, barometer, and microphone — through **39 tools**. A scan starts when you open a tool and tap start. It stops when you leave that screen.
+RadiusRF shows the radios, sensors, and ports this phone already has — Wi-Fi, Bluetooth, BLE, NFC, IR, UWB, USB, GPS, cellular, magnetometer, barometer, and microphone — through **38 tools**. A scan starts when you open a tool and tap start. It stops when you leave that screen.
 
 |  |  |
 |---|---|
-|  **39 tools** | Detect threats · Scan · Analyze · Read / write · Log |
+|  **38 tools** | Detect threats · Scan · Analyze · Read / write · Log |
 |  **Radios** | Wi-Fi, BLE, Classic Bluetooth, NFC, IR, UWB, cellular, GPS, and optional USB receivers |
 |  **No idle scan** | Nothing starts on its own. Services load when a tool needs them |
 |  **On this phone** | No account. Logs stay on the device. Map tiles and Play Services for AR are the exceptions. A file leaves only when you share it |
@@ -64,13 +70,12 @@ A row in this app is a report from the phone or from an attached receiver. It is
 - **Deauth Detector.** Deauthentication and disassociation frames heard on a USB adapter. The tool does not transmit.
 - **USB.** The interfaces on a plugged-in device, including a keyboard and storage together.
 - **Ultrasonic.** Narrow tones between 18 and 24 kHz, when you start that tool.
-- **Connection Log.** This phone’s own apps, hosts, and bytes. Android’s VPN interface is used only to observe and forward IPv4. It is not a remote VPN.
 
 ---
 
 ## 🧰 Features
 
-The Tools screen lists **39 tools** in five groups. Step-by-step manuals are in the **[Complete Tool Guide](docs/TOOLS.md)**.
+The Tools screen lists **38 tools** in five groups. Step-by-step manuals are in the **[Complete Tool Guide](docs/TOOLS.md)**.
 
 <details open>
 <summary><b>Detect threats · 11</b></summary>
@@ -91,7 +96,7 @@ The Tools screen lists **39 tools** in five groups. Step-by-step manuals are in 
 </details>
 
 <details>
-<summary><b>Scan · 11</b></summary>
+<summary><b>Scan · 10</b></summary>
 
 | Tool | What it does |
 |------|--------------|
@@ -99,7 +104,6 @@ The Tools screen lists **39 tools** in five groups. Step-by-step manuals are in 
 | **BLE Scanner** | Devices, GATT explorer, and JSON dumps |
 | **Bluetooth Classic** | Discovery, SDP services, and an SPP serial terminal |
 | **Network Scanner** | Hosts, ports, banners, mDNS, and SSDP on the LAN you are joined to |
-| **Connection Log** | This phone’s apps, hosts, and bytes, plus a PCAP. The VPN interface only observes and forwards IPv4. It is not a remote VPN. IPv6 stays on the normal connection. |
 | **Proximity Radar** | Nearby devices plotted by estimated distance. Pinch to zoom. |
 | **FTM Ranging** | 802.11mc distance to access points that answer |
 | **Mesh Network Scanner** | Bluetooth companion links and LoRa mesh broadcasts. Hear only. |
@@ -146,9 +150,9 @@ The Tools screen lists **39 tools** in five groups. Step-by-step manuals are in 
 | **Run Compare** | Devices that stayed with you across saved wardriving runs |
 </details>
 
-**Locate** follows one Wi-Fi access point or one Bluetooth device while you walk. The cue says whether that target is getting louder or quieter. It does not give a compass heading or a distance in meters. It is opened from WiFi Analyzer, BLE Scanner, or a sweep finding, and it is not one of the 39 tools.
+**Locate** follows one Wi-Fi access point or one Bluetooth device while you walk. The cue says whether that target is getting louder or quieter. It does not give a compass heading or a distance in meters. It is opened from WiFi Analyzer, BLE Scanner, or a sweep finding, and it is not one of the 38 tools.
 
-**Alert Center** is the shared feed of findings from the detectors. It is a tab, not one of the 39 tools.
+**Alert Center** is the shared feed of findings from the detectors. It is a tab, not one of the 38 tools.
 
 ---
 
@@ -306,8 +310,4 @@ The tools report what the phone or an attached receiver heard. Using them to acc
 - The author accepts **no liability** for misuse or for any damages arising from use of this software. It is provided "as is", without warranty of any kind.
 
 By building, installing, or using RadiusRF, you agree to these terms and to the in-app Ethical Use Agreement.
-
-
-  
-</p>
  
